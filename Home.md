@@ -26,6 +26,9 @@ You may include this mod in modpacks and show it in videos such as spotlights, l
 
 Reuploading or otherwise redistributing the mod through unofficial means is **not** permitted.
 
+# Credit & Disclaimer
+Alex's Tamables is an unofficial addon, and has no actual affiliation with the Alex's Mobs team.  Most default textures and entity models, as well as some code snippets used to mirror 1:1 functionality to tamable variants, were originally created by (and thus belong to) the Alex's Mobs team.  This mod was designed to function alongside with and be used in addition to Alex's Mobs so as not to separate and redistribute these assets apart from their source material.  Newly added variant textures are my own.
+
 # Changelog
 ### Version 1.0
 * Added [Tamable Maned Wolves](https://github.com/JayZX535/alexs-tamables-mc/wiki/Maned-Wolf) to the mod with 6 new variants (Melanistic, Red, Cocoa, Golden, Pale, and Leucistic)
