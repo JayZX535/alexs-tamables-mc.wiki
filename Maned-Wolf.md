@@ -1,6 +1,10 @@
 ![Maned Wolf Variants](https://github.com/JayZX535/alexs-tamables-mc/blob/main/maned_wolf_variants.png)
+## Maned Wolf
+Maned wolves can be tamed with apples (low taming progress), golden apples (high taming progress), or enchanted golden apples (immediate tame).  Using apples on an untamed wild maned wolf will now initiate taming instead of activating stink.  Feeding apples to a tamed maned wolf will initiate stink as normal (and award the appropriate achievement).  Stink time is cumulative, and golden apples provide 6x stink duration.  Enchanted golden apples can't be fed to tamed maned wolves.
 
+Tamed maned wolves have 30HP instead of 16HP, and will follow their owners when not commanded to sit.  They can stink while sitting down or standing up, and will also dance to music even while sitting.  Using a dye item on a tamed maned wolf will apply a collar of the appropriate color.  Using shears on a collared maned wolf will remove the collar.  Tamed wolves are passive and will NOT help their owners fight.
 
+Tamable maned wolves can be healed and bred with raw rabbit, cooked rabbit, raw chicken, and cooked chicken.
 
 ### Variants
 0. Melanistic _[Rare]_
