@@ -2,5 +2,5 @@
 Welcome to the Alex's Tamables documentation page!  If you have an issue you wish to report, you may do so [here](https://github.com/JayZX535/alexs-tamables-mc/issues).
 
 # Changelog
-## Version 1.0
+### Version 1.0
 * Added Tamable Maned Wolves to the mod with 6 new variants (Melanistic, Red, Cocoa, Golden, Pale, and Leucistic)
