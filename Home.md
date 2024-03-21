@@ -19,6 +19,14 @@ Alex's Tamables use a taming progress system for taming, where each feeding awar
 
 Watch out, though-- taming progress slowly decays with time!  Walking away and leaving your partial tame unattended for too long might set you back.
 
+# Where to download
+Alex's Tamables is **only** available via Curseforge and Modrinth.  If you have downloaded the mod from anywhere else, you have obtained an illegitimate version, the safety of which **cannot** be assured.  Please ensure you are using only legitimate downloads!
+
+# License
+You may include this mod in modpacks and show it in videos such as spotlights, let's plays, etc.  Credit is appreciated, and shared modpacks should link back to at least one official download source if such a reference is not included automatically.
+
+Reuploading or otherwise redistributing the mod through unofficial means is **not** permitted.
+
 # Changelog
 ### Version 1.0
 * Added [Tamable Maned Wolves](https://github.com/JayZX535/alexs-tamables-mc/wiki/Maned-Wolf) to the mod with 6 new variants (Melanistic, Red, Cocoa, Golden, Pale, and Leucistic)
