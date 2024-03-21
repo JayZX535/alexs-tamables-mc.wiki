@@ -5,16 +5,17 @@
 
 
 ### Commands
-Summon Melanistic
-```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:0}```
+Summon Melanistic:
 
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:0}```
 Summon Red
 
 ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:1}```
-
 Summon Cocoa
+
 ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:2}```
 Summon Default
+
 ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:3}```
 Summon Golden
 ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:4}```
