@@ -36,3 +36,6 @@ Tamable maned wolves can be healed and bred with raw rabbit, cooked rabbit, raw 
 > Summon Pale: ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:5}```
 
 > Summon Leucistic: ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:6}```
+
+### Version History
+> 1.0: Tamable Maned Wolves were added with six new variants to Alex's Tamables
