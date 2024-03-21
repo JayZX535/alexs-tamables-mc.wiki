@@ -3,13 +3,13 @@
 
 
 ### Variants
-> 0. Melanistic _[Rare]_
-> 1. Red
-> 2. Cocoa
-> 3. Default
-> 4. Golden
-> 5. Pale
-> 6. Leucistic _[Rare]_
+0. Melanistic _[Rare]_
+1. Red
+2. Cocoa
+3. Default
+4. Golden
+5. Pale
+6. Leucistic _[Rare]_
 
 ### Configuration Options
 > _Replace Maned Wolf Spawns._  When true, all spawn entries for Alex's Mobs maned wolves will be removed and replaced with Alex's Tamables entries.  This is recommended, as it will allow the new coat colors to spawn with their intended rates.
