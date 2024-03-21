@@ -11,7 +11,7 @@ Most Alex's Tamables creatures come with a new set of variants, most of which ra
 Variants are controlled through the Variant NBT tag.  Nametag Easter egg variants are for the most part preserved, but act as a texture overlay and do NOT affect the creature's underlying variant.
 
 ### Convert Command
-Alex's Mobs creatures can be converted to their Alex's Tamables version using the convertalexsmobs command.  When an Alex's Mobs creature that has an Alex's Tamables equivalent is targeted with this command, it will be swapped to its Alex's Tamables version.
+Alex's Mobs creatures can be converted to their Alex's Tamables version using the ```/convertalexsmobs``` command.  When an Alex's Mobs creature that has an Alex's Tamables equivalent is targeted with this command, it will be swapped to its Alex's Tamables version.
 
 ### Taming Progress System
 Alex's Tamables use a taming progress system for taming, where each feeding awards a random percentage of progress within a range.  This means that there is a finite number of feedings required for each creature, even with food items which award a low amount of taming progress.  Slightly friendlier than a pure RNG system!
