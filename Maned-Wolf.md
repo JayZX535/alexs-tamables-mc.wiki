@@ -13,6 +13,7 @@
 
 ### Commands
 > Summon Melanistic: ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:0}```
+
 > Summon Red: ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:1}```
 
 > Summon Cocoa: ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:2}```
