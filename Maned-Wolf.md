@@ -6,16 +6,16 @@
 
 ### Commands
 Summon Melanistic
-`/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:0}`
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:0}```
 Summon Red
-`/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:1}`
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:1}```
 Summon Cocoa
-`/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:2}`
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:2}```
 Summon Default
-`/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:3}`
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:3}```
 Summon Golden
-`/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:4}`
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:4}```
 Summon Pale
-`/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:5}`
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:5}```
 Summon Leucistic
-`/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:6}`
+```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:6}```
