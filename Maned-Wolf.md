@@ -6,7 +6,6 @@
 
 ### Commands
 Summon Melanistic
-
 ```/summon alexstamables:tamable_maned_wolf ~ ~ ~ {Variant:0}```
 
 Summon Red
